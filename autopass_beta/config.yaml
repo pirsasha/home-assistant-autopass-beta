@@ -1,5 +1,5 @@
 name: Автопропуск Beta
-version: "0.20.40-beta.8"
+version: "0.20.40-beta.9"
 slug: autopass_beta
 description: Autopass experimental beta channel. Separate installation and data.
 arch:
@@ -26,6 +26,7 @@ options:
   dataset_export_api_key: ''
   dataset_export_collector_id: ''
   local_access_enabled: false
+  service_admin_ids: []
   support_cloud_enabled: false
   support_cloud_url: ''
   support_agent_token: ''
@@ -51,6 +52,8 @@ schema:
   dataset_export_api_key: password?
   dataset_export_collector_id: str?
   local_access_enabled: bool
+  service_admin_ids:
+    - str
   support_cloud_enabled: bool
   support_cloud_url: str?
   support_agent_token: password?
