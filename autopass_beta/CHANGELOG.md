@@ -1,3 +1,7 @@
+# 0.20.47-beta.6
+
+Automated beta build; CI and both image smoke tests passed.
+
 # 0.20.47-beta.5
 
 Automated beta build; CI and both image smoke tests passed.
