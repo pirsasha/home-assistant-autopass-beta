@@ -1,14 +1,18 @@
+# 0.20.47-beta.8
+
+Locally built and published amd64/aarch64 beta images. HA ingress authentication fix: preserve the real proxy peer address. Local amd64 import smoke test and 11 ingress identity tests passed; live HA acceptance pending.
+
 # 0.20.47-beta.7
 
-Automated beta build; CI and both image smoke tests passed.
+Locally built and published amd64/aarch64 beta images. HA ingress authentication fix: preserve the real proxy peer address. Local amd64 import smoke test and 11 ingress identity tests passed; live HA acceptance pending.
 
 # 0.20.47-beta.6
 
-Automated beta build; CI and both image smoke tests passed.
+Locally built and published amd64/aarch64 beta images. HA ingress authentication fix: preserve the real proxy peer address. Local amd64 import smoke test and 11 ingress identity tests passed; live HA acceptance pending.
 
 # 0.20.47-beta.5
 
-Automated beta build; CI and both image smoke tests passed.
+Locally built and published amd64/aarch64 beta images. HA ingress authentication fix: preserve the real proxy peer address. Local amd64 import smoke test and 11 ingress identity tests passed; live HA acceptance pending.
 
 # 0.20.40-beta.13
 
