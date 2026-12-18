@@ -1,3 +1,7 @@
+# 0.20.47-beta.9
+
+Locally built and published amd64 and aarch64 images. Improved HA Ingress startup: initial backup waits 60 seconds, session transport timeouts retry once, and HA iframe avoids an offline Service Worker. Kept strict proxy peer verification and separate beta data. Verified 227 core tests, 14 focused ingress tests, browser startup test, both architecture import smoke tests, and an isolated Docker HTTP ingress session (200 in 0.027 s). Full GitHub CI is not green; authenticated HTTPS acceptance on the affected HA installation is still pending.
+
 # 0.20.47-beta.8
 
 Locally built and published amd64/aarch64 beta images. HA ingress authentication fix: preserve the real proxy peer address. Local amd64 import smoke test and 11 ingress identity tests passed; live HA acceptance pending.
